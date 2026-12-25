@@ -1,21 +1,23 @@
-# 薄荷奶白 · Mint Oat
+# Mint Oat · 薄荷奶白
 
-一套给 Mira 用的浅色薄荷绿主题，配一套同色系的深色主题「薄荷夜」。
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-![封面](pro.mira/cover.webp)
+A soft light mint theme for Mira, with a matching dark companion, **Mint Night**.
 
-## 包含什么
+![Cover](pro.mira/cover.webp)
 
-- **薄荷奶白**（浅色）：米白底色、墨绿文字、半透明侧边栏（透出淡淡的薄荷雾背景）、圆角卡片和圆润的聊天气泡。
-- **薄荷夜**（深色）：同一套薄荷绿配色的深色版，系统切到深色时自动使用。
-- **动效**：液态选中（选中标记像液体一样流过去再收拢）、新消息升起、智能体工作时输入框有一圈柔光。动效刻意做得克制，不用流动背景和鼠标高光，长时间看也不晃眼。
+## What's inside
 
-不含任何页面、脚本或网络请求，不申请权限，只有配色、两张背景图和动效设置。
+- **Mint Oat** (light): an oat-white page, ink-green text, a translucent sidebar over a faint mint mist, rounded cards and round chat bubbles.
+- **Mint Night** (dark): the same mint palette in dark, used automatically when your system switches to dark mode.
+- **Motion**: a liquid selection mark (it flows to the row you pick, then settles), new messages rising in, and a soft glow around the input box while an agent works. The motion is kept calm on purpose — no moving background and no pointer highlight — so it stays easy on the eyes for long sessions.
 
-## 使用
+No pages, scripts or network requests, and no permissions: just colors, two background pictures and motion settings.
 
-在 Mira 插件市场安装后，到 设置 › 外观与语言 里选「薄荷奶白」或「薄荷夜」。
-不想要动效的话，在外观设置里关掉「主题动效」。
+## Use
+
+Install it from the Mira plugin market, then pick **薄荷奶白 Mint Oat** or **薄荷夜 Mint Night** in Settings › Appearance.
+To turn the motion off, switch off "Theme motion" in the appearance settings.
 
 ## License
 

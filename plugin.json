@@ -1,7 +1,7 @@
 {
   "name": "mint-oat-theme",
-  "version": "0.1.0",
-  "description": "浅色薄荷绿主题：米白底色、墨绿文字、半透明侧边栏、圆润气泡和液态选中动效，附配套深色「薄荷夜」。A soft light mint theme for Mira with a matching dark companion.",
+  "version": "0.2.0",
+  "description": "A soft light mint theme for Mira: oat-white page, ink-green text, a translucent sidebar, round chat bubbles and a liquid selection mark, with a matching dark companion (Mint Night). 日本語: やさしいミントグリーンのライトテーマ。ダークテーマ付き。",
   "extensions": {
     "pro.mira": {
       "apiVersion": 1,
@@ -15,7 +15,8 @@
         ]
       },
       "icon": "pro.mira/icon.webp",
-      "cover": "pro.mira/cover.webp"
+      "cover": "pro.mira/cover.webp",
+      "descriptionZh": "浅色薄荷绿主题：米白底色、墨绿文字、半透明侧边栏、圆润气泡和液态选中动效，附配套深色「薄荷夜」。"
     }
   },
   "author": {
