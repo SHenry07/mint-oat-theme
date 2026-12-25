@@ -1,0 +1,26 @@
+{
+  "name": "mint-oat-theme",
+  "version": "0.1.0",
+  "description": "浅色薄荷绿主题：米白底色、墨绿文字、半透明侧边栏、圆润气泡和液态选中动效，附配套深色「薄荷夜」。A soft light mint theme for Mira with a matching dark companion.",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Mint Oat",
+      "displayNameZh": "薄荷奶白",
+      "category": "themes",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/mint-oat-day.json",
+          "pro.mira/themes/mint-oat-night.json"
+        ]
+      },
+      "icon": "pro.mira/icon.webp",
+      "cover": "pro.mira/cover.webp"
+    }
+  },
+  "author": {
+    "name": "SHenry07"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/SHenry07/mint-oat-theme"
+}

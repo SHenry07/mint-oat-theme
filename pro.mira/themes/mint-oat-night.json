@@ -1,0 +1,58 @@
+{
+  "label": "薄荷夜",
+  "family": "dark",
+  "colors": {
+    "bg": "#15211c",
+    "chrome": "#101915",
+    "fg": "#e4efe8",
+    "accent": "#6ccba8"
+  },
+  "tokens": {
+    "--surface-0": "#15211c",
+    "--surface-2": "#1b2a24",
+    "--surface-3": "#22332c",
+    "--th-window": "rgba(16, 25, 21, 0.35)",
+    "--th-sidebar": "rgba(22, 38, 31, 0.55)",
+    "--accent-text": "#7fd6b4",
+    "--accent-fg": "#0d221a",
+    "--brand-glow-a": "#6ccba8",
+    "--brand-glow-b": "#2f8f6e",
+    "--th-count": "#6ccba8",
+    "--th-count-fg": "#0d221a",
+    "--th-focus": "#5fbf9b",
+    "--th-action": "#7fd6b4",
+    "--th-action-fg": "#0d221a",
+    "--th-menu-on": "#24453a",
+    "--th-bubble": "#20302a",
+    "--th-bubble-own": "#21443a",
+    "--th-primary": "#6ccba8",
+    "--th-primary-fg": "#0d221a",
+    "--th-primary-h": "#82d8b8",
+    "--th-nav-on": "#24453a",
+    "--th-nav-on-fg": "#7fd6b4",
+    "--th-row-on": "#23443a",
+    "--th-row-on-fg": "#7fd6b4"
+  },
+  "style": {
+    "corners": "round",
+    "depth": "standard",
+    "bubble": "round"
+  },
+  "images": [
+    {
+      "area": "window",
+      "source": "assets/mint-mist-night.webp",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ],
+      "opacity": 1
+    }
+  ],
+  "motion": {
+    "select": "liquid",
+    "message": "rise",
+    "run": "ring"
+  }
+}

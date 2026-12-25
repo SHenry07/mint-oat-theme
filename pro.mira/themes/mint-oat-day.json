@@ -1,0 +1,80 @@
+{
+  "label": "薄荷奶白",
+  "family": "light",
+  "colors": {
+    "bg": "#f2efe5",
+    "chrome": "#e7ece3",
+    "fg": "#1e3b2f",
+    "accent": "#6ccba8"
+  },
+  "tokens": {
+    "--surface-0": "#f2efe5",
+    "--surface-1": "#e7ece3",
+    "--surface-2": "#f6f3ea",
+    "--surface-3": "#eceee5",
+    "--surface-elev": "#f7f4eb",
+    "--th-window": "rgba(242, 239, 229, 0.55)",
+    "--th-sidebar": "rgba(226, 236, 228, 0.62)",
+    "--th-header": "rgba(242, 239, 229, 0.85)",
+    "--th-fg": "#1e3b2f",
+    "--th-fg-2": "#2a4a3d",
+    "--th-fg-3": "#38584a",
+    "--th-fg-4": "#466557",
+    "--th-fg-5": "#647e72",
+    "--th-fg-faint": "#8fa399",
+    "--th-fg-6": "#c3d1c8",
+    "--th-on-ink": "#f2efe5",
+    "--accent": "#7cc4a8",
+    "--accent-text": "#26745a",
+    "--accent-fg": "#10281f",
+    "--accent-dim": "#b9e6d4",
+    "--brand-glow-a": "#7cc4a8",
+    "--brand-glow-b": "#b8dccb",
+    "--th-count": "#2b8264",
+    "--th-count-fg": "#ffffff",
+    "--th-focus": "#4fb892",
+    "--th-action": "#26745a",
+    "--th-action-fg": "#ffffff",
+    "--th-menu-on": "#d6e9de",
+    "--th-bubble": "#e7ebe1",
+    "--th-bubble-own": "#d3e7da",
+    "--th-primary": "#26745a",
+    "--th-primary-fg": "#ffffff",
+    "--th-primary-h": "#1f634c",
+    "--th-control-bg": "#ebeee6",
+    "--th-control-bg-h": "#e1e8de",
+    "--th-selected-bg": "#dcebe1",
+    "--edge-subtle": "#dfe4d9",
+    "--edge-default": "#cfd8cc",
+    "--edge-strong": "#b4c6b9",
+    "--th-nav-bg": "#e0e9e0",
+    "--th-nav-hover": "#d4e2d7",
+    "--th-nav-on": "#c7e0d3",
+    "--th-nav-on-fg": "#1f6a51",
+    "--th-row-hover": "#e2ebe2",
+    "--th-row-on": "#cbe4d7",
+    "--th-row-on-fg": "#1f6a51"
+  },
+  "style": {
+    "corners": "round",
+    "depth": "standard",
+    "bubble": "round"
+  },
+  "images": [
+    {
+      "area": "window",
+      "source": "assets/mint-mist-day.webp",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ],
+      "opacity": 0.55
+    }
+  ],
+  "motion": {
+    "select": "liquid",
+    "message": "rise",
+    "run": "ring"
+  }
+}
